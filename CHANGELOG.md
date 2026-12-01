@@ -2,6 +2,14 @@
 
 All notable changes to the Enrolment conditions plugin will be documented in this file.
 
+## 1.2.0+uai.4 - 2026-12-01
+
+### Fixed
+- `$plugin->requires` is 2026100500, Moodle 5.3.0, instead of 2026100200, a 5.3 pre-release build: the plugin claims only 5.3 (`$plugin->supported = [503, 503]`), so it now refuses a pre-release site it never claimed. Version 2026120100.
+
+### Changed
+- `tests/marketplace_readiness_test.php` follows the fleet template again, which adds three checks: every string the plugin names exists in `lang/en`, `lang/pt_br` has the same keys and placeholders, and `$plugin->requires` falls in the lowest supported branch.
+
 ## 1.2.0+uai.3 - 2026-11-27
 
 ### Fixed
