@@ -2,6 +2,14 @@
 
 All notable changes to the Enrolment conditions plugin will be documented in this file.
 
+## Unreleased
+
+### Changed
+
+- Release zips and GitHub downloads now carry `lang/pt_br`, with every other language in the
+  repository: many sites install straight from GitHub. The package for the Moodle plugins
+  directory stays English-only and is built apart.
+
 ## 1.2.0+uai.4 - 2026-12-01
 
 ### Fixed

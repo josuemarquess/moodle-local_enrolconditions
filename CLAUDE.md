@@ -136,8 +136,8 @@ docs/                upstream's documentation (en, pt_BR), export-ignored
   (privacy requests); it never validates for the current user. Reason: its caller is the privacy system, with no
   user to check reach for.
 - **Subplugin tests live under the root `tests/condition/`.** Reason: the plugin CI runs only the root suite.
-- **`lang/pt_br`** (and `condition/<name>/lang/pt_br/`) exists, in lockstep with `lang/en`, `export-ignore`d; in
-  Portuguese "inscrição", never "matrícula".
+- **`lang/pt_br`** (and `condition/<name>/lang/pt_br/`) exists, in lockstep with `lang/en`, and ships (never
+  `export-ignore`d); in Portuguese "inscrição", never "matrícula".
 
 ## Testing notes
 
