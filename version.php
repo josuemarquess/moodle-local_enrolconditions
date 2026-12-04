@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_enrolconditions';
-$plugin->version = 2026120100;
-$plugin->requires = 2026100500;
-$plugin->supported = [503, 503];
-$plugin->release = '1.2.0+uai.4';
-$plugin->maturity = MATURITY_STABLE;
+$plugin->version = 2026120301;
+$plugin->requires = 2025100603;
+$plugin->supported = [501, 501];
+$plugin->release = '1.2.0+uai.4-moodle51-rc2';
+$plugin->maturity = MATURITY_RC;
