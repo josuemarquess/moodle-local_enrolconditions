@@ -10,6 +10,30 @@ All notable changes to the Enrolment conditions plugin will be documented in thi
   repository: many sites install straight from GitHub. The package for the Moodle plugins
   directory stays English-only and is built apart.
 
+
+## 1.2.0+uai.4-moodle51-rc2 - 2026-12-03
+
+### Compatibility
+
+- Target Moodle 5.1.3+ compatibility.
+- Adjust minimum Moodle version requirements.
+- Adjust compatibility metadata for all eight condition subplugins.
+- Align plugin version dependencies.
+- Add an upgrade step for the compatibility adaptation.
+- Target Moodle 5.1 in automated testing configuration.
+
+### Project attribution
+
+- Original development: Kelson Medeiros.
+- Corrections and enhancements: Anderson Blaine.
+- Moodle 5.1.3+ compatibility adaptations: Josué Marques.
+
+This adaptation aims to preserve all existing features and previous enhancements.
+
+**Status:** Pre-release, pending functional validation.
+
+
+
 ## 1.2.0+uai.4 - 2026-12-01
 
 ### Fixed
