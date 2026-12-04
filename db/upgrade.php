@@ -42,5 +42,13 @@ function xmldb_local_enrolconditions_upgrade(int $oldversion): bool {
         upgrade_plugin_savepoint(true, 2026112300, 'local', 'enrolconditions');
     }
 
+    
+    if ($oldversion < 2026120301) {
+        // RC1 used the upstream cursor; the fork resumes by instance and user instead.
+        unset_config('periodiccursor', 'local_enrolconditions');
+        upgrade_plugin_savepoint(true, 2026120301, 'local', 'enrolconditions');
+    }
+
+    
     return true;
 }
