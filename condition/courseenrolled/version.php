@@ -32,4 +32,4 @@ $plugin->supported = [501, 501];
 $plugin->release = '1.0.0-moodle51-rc2';
 $plugin->maturity = MATURITY_RC;
 $plugin->dependencies = ['local_enrolconditions' => 2026120301];
-;
+
