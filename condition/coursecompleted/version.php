@@ -24,10 +24,12 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+
 $plugin->component = 'enrolcond_coursecompleted';
-$plugin->version = 2026112301;
-$plugin->requires = 2026100200;
-$plugin->supported = [503, 503];
-$plugin->release = '1.0.0';
-$plugin->maturity = MATURITY_STABLE;
-$plugin->dependencies = ['local_enrolconditions' => 2026112301];
+$plugin->version = 2026120301;
+$plugin->requires = 2025100603;
+$plugin->supported = [501, 501];
+$plugin->release = '1.0.0-moodle51-rc2';
+$plugin->maturity = MATURITY_RC;
+$plugin->dependencies = ['local_enrolconditions' => 2026120301];
+
