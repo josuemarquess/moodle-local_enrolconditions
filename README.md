@@ -17,7 +17,10 @@ This repository is a fork of [moodle-by-kelsoncm/moodle-local_enrolconditions](h
 Requirements
 ------------
 
-- Moodle 5.3 LTS or later (`$plugin->requires` 2026100200; tested on Moodle 5.3).
+- Moodle 5.1.3 or later (`$plugin->requires` 2025100603).
+- Compatibility adaptations targeting the Moodle 5.1 branch.
+- No additional plugin is required.
+- This RC2 release is intended for testing and validation in a staging environment before production deployment.
 - No other plugin is required. The enrolment method [`enrol_conditional`](https://github.com/uaiblaine/moodle-enrol_conditional) is the engine's main client and requires this plugin, not the other way round.
 
 
@@ -29,6 +32,31 @@ Install the plugin like any other plugin to folder `/local/enrolconditions`.
 See http://docs.moodle.org/en/Installing_plugins for details on installing Moodle plugins.
 
 The eight condition subplugins ship inside this plugin, in `condition/`, and are installed with it. After installation there is no step to run: the conditions work as soon as an enrolment method uses them. Administrators enable and disable condition types in *Site administration > Plugins > Enrolments > Enrolment conditions > Manage conditions*.
+
+Both plugins must be installed in the following order:
+
+### Step 1 - Condition engine
+
+- Plugin: local_enrolconditions
+- Directory: /local/enrolconditions
+- [Download RC2](https://github.com/josuemarquess/moodle-local_enrolconditions/releases/tag/moodle51-rc2)
+
+### Step 2 - Conditional enrolment
+
+- Plugin: enrol_conditional
+- Directory: /enrol/conditional
+- [Download RC2](https://github.com/josuemarquess/moodle-enrol_conditional/releases/tag/moodle51-rc2)
+
+### Step 3 - Moodle upgrade
+
+Navigate to Site administration > Notifications
+and complete the plugin installation process.
+
+### Step 4 - Validation
+
+Enable Conditional self enrolment and validate
+its functionality in a staging environment
+before production deployment.
 
 
 Conditions included
