@@ -20,8 +20,8 @@ Requirements
 - Moodle 5.1.3 or later (`$plugin->requires` 2025100603).
 - Compatibility adaptations targeting the Moodle 5.1 branch.
 - No additional plugin is required.
+- The enrolment method [`enrol_conditional`](https://github.com/josuemarquess/moodle-enrol_conditional) is the engine's main client and requires this plugin, not the other way round.
 - This RC2 release is intended for testing and validation in a staging environment before production deployment.
-- No other plugin is required. The enrolment method [`enrol_conditional`](https://github.com/uaiblaine/moodle-enrol_conditional) is the engine's main client and requires this plugin, not the other way round.
 
 
 Installation
