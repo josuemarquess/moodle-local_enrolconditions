@@ -33,7 +33,8 @@ See http://docs.moodle.org/en/Installing_plugins for details on installing Moodl
 
 The eight condition subplugins ship inside this plugin, in `condition/`, and are installed with it. After installation there is no step to run: the conditions work as soon as an enrolment method uses them. Administrators enable and disable condition types in *Site administration > Plugins > Enrolments > Enrolment conditions > Manage conditions*.
 
-Both plugins must be installed in the following order:
+To use the conditional self-enrolment functionality,
+install both plugins in the following order:
 
 ### Step 1 - Condition engine
 
